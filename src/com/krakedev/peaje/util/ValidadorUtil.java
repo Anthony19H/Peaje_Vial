@@ -4,14 +4,14 @@ public class ValidadorUtil {
 	
 	
 	public boolean esMontoValido(double monto) {
-		if(monto>0) {
+		if(monto > 0) {
 			return true;
 		}else {
 			return false;
 		}
 	}
 	
-	public boolean esTipoValiodo(String tipo) {
+	public boolean esTipoValido(String tipo) {
 		if(tipo == "L" || tipo == "P") {
 			return true;
 		}else {

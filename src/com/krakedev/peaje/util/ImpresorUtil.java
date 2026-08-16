@@ -6,6 +6,7 @@ public class ImpresorUtil {
 	
 	
 	public void imprimirVehiculo(Vehiculo vehiculo) {
+		
 		System.out.println("Placa: " + vehiculo.getPlaca());
 		System.out.println("Tipo: " + vehiculo.getTipo());
 		System.out.println("Propietario: " + vehiculo.getPropietario().getNombre());
